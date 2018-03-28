@@ -13,6 +13,10 @@ Please be aware the containing page can still be modified so the signature only 
 
 # Macro paramters
 
+## title
+
+The contract title.
+
 ## signers
 
 List of named users who can sign the contract. Is merged with _signerGroups_ and inherited signers.
@@ -37,17 +41,35 @@ Maximum number of signatures to accept. Existing signatures are not removed.
 
 Set to 0 (zero) to [disable signing ](https://github.com/baloise/digital-signature/issues/16) without modifying the signers.
 
-# notified
+## notified
 
 Named users to be notified when a contract is signed.
-Notification is send through confluence built in notification system and per email if an SMTP server is configured.
 
+Notification is sent through [confluence built in notification system](https://confluence.atlassian.com/confcloud/notifications-724765365.html) and per email if an SMTP server is configured.
 
-# Wiki markup
-...tbd
+## panel
 
-# Notification
-...tbd
+Toggle panel around contract. 
 
-# Export 
-...tbd
+It is highly recommended to use the panel as otherwise surrounding page and the contract may be confused. Also the macro action icons are embedded in the panel.
+
+## protectedContent 
+
+If selected a protected child page is created. Only writers on the parent page have access to this page. Every signer of the contract automatically gets read access to this child page. 
+
+For security reasons the child page uses the same unique key as the contract (see above). It is recommended to first finalize the contract title and body and then activate the protected content, as existing pages are not deleted automatically.
+
+This is useful for a [NDA](https://en.wikipedia.org/wiki/Non-disclosure_agreement)s.
+
+# Macro body
+
+You can use a safe subset of [markdown](https://daringfireball.net/projects/markdown/). External content (links and images) is disabled, as they would allow to change a signed contract. 
+
+[flexmark](https://github.com/vsch/flexmark-java) is used as rendering engine.
+
+# Macro actions
+
+Via the icons in the surrounding panel, you can 
+* send email to signers
+* export the contract - display a HTML version without the surrounding page
+* access the protected content child page
