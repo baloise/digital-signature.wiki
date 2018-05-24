@@ -4,7 +4,7 @@ The macro allows to insert a contract into a confluence page and to sign that co
 
 A contract consists of a title and a body. The body must have a minimum length of 10 characters.
 
-Once the contract is signed the contents can not be modified any more. To ensure this the contract is stored outside of the confluence page, see [issue #1](https://github.com/baloise/digital-signature/issues/1). A unique key is calculated base on the title, body and containing page id.
+Once the contract is signed the contents can not be modified any more. To ensure this, the contract is stored outside of the confluence page, see [issue #1](https://github.com/baloise/digital-signature/issues/1). A unique key is calculated base on the title, body and containing page id.
  
 This means, as soon as you change the content or title of the contract or you copy it to a different page you will loose all signatures.
 When you restore (page history) to a signed state, signatures reappear. When you copy the same contract twice to the same page they signature of one contract will be applied to all of them. 
