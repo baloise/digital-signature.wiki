@@ -11,7 +11,7 @@ When you restore (page history) to a signed state, signatures reappear. If you c
 
 Please be aware the containing page can still be modified so the signature only applies to the content inside macro title and body. You don't sign the page but the content of the contract.
 
-# Macro paramters
+# Macro parameters
 
 ## title
 
