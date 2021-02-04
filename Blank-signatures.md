@@ -22,7 +22,6 @@ But most important there needs to be content, other wise you a giving a [blank s
 
 **See also**
 
-https://github.com/baloise/digital-signature/issues/46#issuecomment-620633969
-
-https://github.com/baloise/digital-signature/issues/51
-
+- https://github.com/baloise/digital-signature/issues/46#issuecomment-620633969
+- https://github.com/baloise/digital-signature/issues/51
+- https://github.com/baloise/digital-signature/issues/1#issuecomment-391788012
